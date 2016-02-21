@@ -1,7 +1,7 @@
 # Current MVCR Call & Dev Plan: 
 Objective: finish the work of the spec and adopt changes on the call that we can get as near to 0.8 as possible.   
 
-Method: Go through and focus on the fields and their definitions, but them in a table and clean them up. 
+Method: Go through and focus on the fields and their definitions, put them in a table and clean them up. 
 As  v0.7 was accepted by the workgroup, we are working as a group via calls and from consensus to update the specification to version 8. 
 
 - if there is any disagreement about the spec - we create an issue in git hub and then added in priority to the agenda. 
