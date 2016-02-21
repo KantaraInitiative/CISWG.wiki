@@ -1,4 +1,4 @@
-E### 2.2 PII Controller, Contact & Policy
+### 2.2 PII Controller, Contact & Policy
 
 The purpose of this section is to identify the entity that is accountable for data protection and the privacy policy tp which the consent is bound.
 
