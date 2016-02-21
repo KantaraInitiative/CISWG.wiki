@@ -1,3 +1,5 @@
+### 2.1 Header
+
 The purpose of this section is to set out the meta-data for the consent transaction. This section will contain the following fields:
 
 | Field Name | Description | Type | Notes |
