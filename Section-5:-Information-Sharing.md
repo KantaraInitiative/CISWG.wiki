@@ -1,0 +1,1 @@
+How information sharing relationships are listed in spec
