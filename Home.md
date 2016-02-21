@@ -24,6 +24,5 @@ Once Core work Items are finished then the Agenda will be filled by priority fir
 5. PII collected & Sensitive Data Categories Specification table, fields and documentation (create issues and discussion points (issues#12) 
 6. Sharing
 7. Extension (optional items that may be required in some circumstances but are not always required, listed with the section and description)
-
 8. Priority Field Item Discussion/Issues 
 9. All other issues/discussions by priority or order of appearance. 
