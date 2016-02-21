@@ -17,5 +17,3 @@ The following example is from an online financial institution
 | ------ | ------ | :------: | :------: |
 | __Financial__ | Tax Authority  | Required by Law Enforcement or Government | Financial institution required to disclose personal financial information for tax purposes |
 | __Contact__ | Advertising Network| Marketing Third Parties | Ad supported web site |
-
-# 
