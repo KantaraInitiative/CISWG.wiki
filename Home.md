@@ -13,6 +13,7 @@ Welcome to the MVCR Project wiki!
 7. Extension (optional items that may be required in some circumstances but are not always required, listed with the section and description)
 
 **Priority Field Item Discussion/Issues**
+
 1. - Issue #15 - (Mark recommends tabling this issue until the last item of the priority fields, providing most time to consider issue as possible) 
 2.  Header Field Addition : Consent Type #14 
 
