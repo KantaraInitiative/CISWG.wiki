@@ -4,13 +4,13 @@ The purpose of this section is to identify the entity that is accountable for da
 
 | Field Name | Description | Type | Notes |
 | --- | --- | --- | --- |
-| Data Controller | That entity that is accountable for compliance over the PII | Required | Typically the entity that owns the web site that the is issuing the consent receipt |
-| Data Processor | The entity that has collected the PII | Optional | When the site operator is acting on behalf of the Data Controller |
+| Data Controller | The entity that is accountable for processing PII | Required | This can be the person the company owner, or CPO |
+| Data Processor | The entity that has collected the PII | Optional | When the site/company that operator is acting on behalf of the Data Controller |
 | Contact Name| The person/role to contact for privacy issues | Required | |
 | Contact Address | Physical Address | Required | |
 | Contact Email | Email Address | Required | |
 | Contact Phone | Phone Number | Required | |
-| Privacy Policy | URL of the privacy policy as at the time of the receipt | Required | Note that this means that the entity needs to retain copies of prior privacy policies |
+| Privacy Policy | URL of the privacy policy  at the time of the receipt | Required | Note best practice guidance for org is  to retain copies of  privacy policies at point of consent - or that privacy policy is attached to the receipt payload  |
 | Privacy Label | URL of the short privacy notice, if one exists for the entity | Optional | This field is still only tentatively part of the standard |
 
 #### PII Controller, Contact and Policy Example ####
