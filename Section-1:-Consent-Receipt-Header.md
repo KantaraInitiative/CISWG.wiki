@@ -17,7 +17,6 @@ The purpose of this section is to set out the meta-data for the consent transact
 | ------:	| ------	|
 | __Jurisdiction:__ | CA |
 | __Consent Time Stamp:__ | 2016/02/08 12:20:34 EST |
-| __Consent Type:__ | Expressed |
 | __Collection Method:__ | Opt-In checkbox on a web form |
 | __Collection Site:__ | [http://www.consentreceipt.org](http://www.consentreceipt.org) |
 | __Consent ID:__ | C159A448-A69B-44BF-BFCE-6403FB5D06EE |
