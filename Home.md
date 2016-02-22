@@ -15,7 +15,7 @@ Welcome to the MVCR Project wiki!
 **Priority Field Item Discussion/Issues**
 
 1. [Issue #15](https://github.com/KantaraInitiative/CISWG/issues/15) - (Mark recommends tabling this issue until the last item of the priority fields, providing most time to consider issue as possible) 
-2. [Issue #14](https://github.com/KantaraInitiative/CISWG/issues/14) Header Field Addition : Consent Type 
+2. [Issue #14](https://github.com/KantaraInitiative/CISWG/issues/14) - Header Field Addition : Consent Type 
 
  
 **All other issues/discussions by priority or order of appearance. **
