@@ -4,7 +4,7 @@ The purpose of this section is to identify the entity that is accountable for da
 
 | Field Name | Description | Type | Notes |
 | --- | --- | --- | --- |
-| Data Controller | The entity that is accountable for processing PII | Required | This can be the person the company owner, or CPO |
+| Data Controller | The entity that is accountable for processing PII | Required | This can be the company owner, CPO |
 | Data Processor | The entity that has collected the PII | Optional | When the site/company that operator is acting on behalf of the Data Controller |
 | Contact Name| The person/role to contact for privacy issues | Required | |
 | Contact Address | Physical Address | Required | |
