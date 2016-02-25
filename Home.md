@@ -14,4 +14,16 @@ Importantly, this is a record that makes consent visible and usable by the recip
 Secondary Objective 
 - to provide a specification so that the record can be validated for basic compliance with minimum laws covering consent in that context. 
 
+To achieve these goals the specification has been developed with 
 
+1. MVCR Fields
+- the MVCR fields are a MUST
+- they MUST be in the order of the specification
+
+2. Example of Fields Filled IN
+- this will be a table which will show the field output
+
+3. the MVCR - Data Fields and Descriptions are not a MUST 
+- but are placed in a table as an example - and a common path for implementation
+- the data fields are not a MUST for the MVCR to be valid when it is provided in any format
+- the data fields are used for backend
