@@ -2,14 +2,18 @@ Welcome to the MVCR Project wiki!
 
 Agenda creation is defined by the objection and method of work outlined https://github.com/KantaraInitiative/CISWG/wiki/Agenda:-Objective-&-Method
 
-
 Primary Objective of the MVCR
 
-To provide a specification for the minimum required fields for a consent record. The basic policy goal of the MVCR is to provide a tool for consent buttons online that provide a consent receipt. 
+The primary goal of the MVCR is to provide a tool to open digital consent online by providing a consent receipt. 
 
-As long as the receipt has a data controller contact and is provided by the service, this then provides at least provides a partially compliant consent receipt.  
+As long as the receipt has the basic requirements of consent; data controller contact and is provided by the service at point of consent, then this opens consent    
 
-Importantly, this is a record that makes consent visible and usable by the recipient at the point of consent.  It is this open communication that enable a two way conversation (if necessary about the purpose and use of PII)
+In this regard, a consent receipt opens consent by:
+* the subject obtains a record of consent 
+* provides a way to manage consent in context.
+* the subject can use the receipt to communicate with the data controller about the consent, 
+* the consent receipt can be used to interact with the data controller and assert rights . i.e. withdraw consent 
+* the consent receipt can be used to see if the consent if valid
 
 Secondary Objective 
 - to provide a specification so that the record can be validated for basic compliance with minimum laws covering consent in that context. 
