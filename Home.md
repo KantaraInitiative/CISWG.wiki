@@ -23,9 +23,10 @@ The receipt is a legal policy document in so much that is designed to be a host 
 
 It achieves this by linking to required open notice requirements. Mandatory links, proportional to the context of consent, must be recorded in the receipt so that it can be contextually relevant and scale to the widest array of contexts.   (I.e. icons, trust frameworks, identity frameworks, reputation frameworks)
 
-Measurable as basis for consent frameworks by being a versatile consent receipt that is scalable for market and cross domain self-regulation of consent. 
+The MVCR is intended to be measurable as a basis for consent frameworks by, being a versatile consent receipt, that is scalable for market and cross domain self-regulation of consent. (?)
 
-All components of the receipt are then usable in any order post consent to create iterations to the consent and its extended preference in order to maintain a current consent authorisation policy across contexts. 
+All components of the receipt are then usable, in any order post consent, to create iterative updates to the consent. Maintaining a current 'state' of consent authorisation policy across contexts. 
+(note: should the MVCR - refer to a record, and the iterative updates referred to as receipts? 
 (note: proportionality needs to be defined) 
 
 # Index
