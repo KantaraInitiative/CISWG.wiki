@@ -2,32 +2,52 @@ Welcome to the MVCR Project wiki!
 
 Agenda creation is defined by the objection and method of work outlined https://github.com/KantaraInitiative/CISWG/wiki/Agenda:-Objective-&-Method
 
-Primary Objective of the MVCR
+The MVCR is specification for to open consent. 
 
-The primary goal of the MVCR is to provide a tool to open digital consent online by providing a consent receipt. 
-
-As long as the receipt has the basic requirements of consent; data controller contact and is provided by the service at point of consent, then this opens consent    
-
-In this regard, a consent receipt opens consent by:
-* the subject obtains a record of consent 
-* provides a way to manage consent in context.
+Opens consent by:
+* the subject obtains a record of consent at point of consent so as to be contextually usable
 * the subject can use the receipt to communicate with the data controller about the consent, 
-* the consent receipt can be used to interact with the data controller and assert rights . i.e. withdraw consent 
-* the consent receipt can be used to see if the consent if valid
+* the consent receipt can be used to interact with the data controller and assert rights . i.e. withdraw consent, post consent
+* The policy fields have minimum requirements for the data put into them to be valid and 
+* must be proportionally linked. i.e. if the receipt is written then the piece of paper then phone number and address are linked via paper.  If the context is digital than the contact information and address should be linked and viewable real time. 
 
-Secondary Objective 
-- to provide a specification so that the record can be validated for basic compliance with minimum laws covering consent in that context. 
+Validation: 
+* the consent receipt can be used to see if the contact and data controller fields are responsive to the minimum legal level in order to be valid for contextual use.
 
-To achieve these goals the specification has been developed with 
+Their is a project kit for finding the legal reference and notice requirements for each field relevant to your jurisdiction and legal context so that the receipt can scale .  (Knowledge Base Link)
 
-1. MVCR Fields
-- the MVCR fields are a MUST
-- they MUST be in the order of the specification
+The fields themselves provide the minimum common consent policy template and the use of this specification as standard to make it and Open Consent receipt. Requireing the order of the fields to mandatory for the spec implementation to be compliant. 
 
-2. Example of Fields Filled IN
-- this will be a table which will show the field output
+In this regard, valid and responsive contact information, purpose and sharing policy links to those purposes are collected for all contexts. 
 
-3. the MVCR - Data Fields and Descriptions are not a MUST 
-- but are placed in a table as an example - and a common path for implementation
-- the data fields are not a MUST for the MVCR to be valid when it is provided in any format
-- the data fields are used for backend
+Their are optional fields to provide added functionality, compliance and notice requirements. 
+
+The receipt is legal policy document in so much that is designed to be a host to consent, notice and trust tech to extend the receipt, as well it is intended to link notice requierments for the consent to be legally open to the receipt. Making mandatory links proportional to context of consent recorded in the receipt so that it can be scaled to any (all) .  (including: icons, trust frameworks, identity frameworks and reputation frameworks)
+
+Making the consent receipt versatile and scalable for the market self regulation of consent. 
+
+All components of the receipt are then usable in any order to create interations of the receipt and to be linked for authorisation policy. 
+
+The Receipt specifications Have 5 Sections
+
+Index Here
+
+(Notes)
+- Header
+
+This is a must
+
+Optional Fields
+
+--It is recommend that the Data Fields  and categoires be used pre-v1. As a result these are recommended/mandatory for  the  version .08 of the consent receipt. 
+
+- Put in Data Fields and Descriptions
+
+- Put in Purpose Fields 
+
+- Sharing
+
+- Extensibility
+- Overall Table
+
+
