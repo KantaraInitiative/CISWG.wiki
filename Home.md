@@ -1,6 +1,5 @@
 Welcome to the MVCR Project wiki!
 
-
 The MVCR is specification for to open consent. 
 
 Open consent by:
@@ -17,15 +16,17 @@ Open consent by:
 * There is a project kit for finding the legal reference and notice requirements for each field relevant to your jurisdiction and legal context so that the receipt can scale.  (Knowledge Base Link)
 * The fields themselves provide the minimum common consent policy template and the use of this specification as standard to make it and Open Consent receipt. Requiring the order of the fields to mandatory for the spec implementation to be compliant. 
 * (note: The receipt is intended to perform if valid and responsive contact information is provided. Purpose, sharing policy links, frameworks are intended to be proportional to technology used to collect the PII.  In so much that this MVCR is designed so that it can be used in all contexts. (AKA Open Consent)
-
-Optional fields are then listed to provide commonly required basic consent functionality, compliance and notice requirements. 
+* Optional fields are then listed to provide commonly required basic consent functionality, compliance and notice interoperability across a diverse range of requirements. 
 
 ##Legal Policy
-The receipt is a legal policy document in so much that is designed to be a host to consent notice requirements and trust certifiable tech to extend the receipt, as well it is intended to link notice requirements for the consent to be legally open to the receipt. Making mandatory links proportional to context of consent recorded in the receipt so that it can be scaled to any (all).  (Including: icons trust frameworks, identity frameworks and reputation frameworks)
+The receipt is a legal policy document in so much that is designed to be a host to consent notice requirements and trust certifiable tech to extend the receipt. 
+
+It achieves this by linking to required open notice requirements. Mandatory links proportional must be proportional to context of consent recorded in the receipt so that it can be scaled to any (all).  (Including: icons trust frameworks, identity frameworks and reputation frameworks)
 
 Measurable as basis for consent frameworks by being a versatile consent receipt that is scalable for market and cross domain self-regulation of consent. 
 
 All components of the receipt are then usable in any order post consent to create iterations to the consent and its extended preference in order to maintain a current consent authorisation policy across contexts. 
+(note: proportionality needs to be defined) 
 
 # Index
 The MVCR Specification has 6 Sections
