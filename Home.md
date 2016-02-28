@@ -19,9 +19,9 @@ Open consent by:
 * Optional fields are then listed to provide commonly required basic consent functionality, compliance and notice interoperability across a diverse range of requirements. 
 
 ##Legal Policy
-The receipt is a legal policy document in so much that is designed to be a host to consent notice requirements and trust certifiable tech to extend the receipt. 
+The receipt is a legal policy document in so much that is designed to be a host to consent notice requirements and be used to certify trust based frameworks.  
 
-It achieves this by linking to required open notice requirements. Mandatory links proportional must be proportional to context of consent recorded in the receipt so that it can be scaled to any (all).  (Including: icons trust frameworks, identity frameworks and reputation frameworks)
+It achieves this by linking to required open notice requirements. Mandatory links, proportional to the context of consent, must be recorded in the receipt so that it can be contextually relevant and scale to the widest array of contexts.   (I.e. icons, trust frameworks, identity frameworks, reputation frameworks)
 
 Measurable as basis for consent frameworks by being a versatile consent receipt that is scalable for market and cross domain self-regulation of consent. 
 
