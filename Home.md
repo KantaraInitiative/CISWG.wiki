@@ -70,7 +70,7 @@ The MVCR Specification has 6 Sections
 ## Field Guidance and examples
 
 ## Project Kit (s)
-- Guide to getting legal notice requirements and best practices and adding to MVCR
+- Guide to getting legal notice requirements and best practices and adding to MVCR (note: no legal assurances or liability is provided with the use or provision of this project kit and it is the responsibility of the Grantor to meet all legal requirements)
 - Guide to adding frameworks
 
 ## Purpose Fields
