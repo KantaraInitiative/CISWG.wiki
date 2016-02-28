@@ -1,6 +1,6 @@
 # Introduction
 
-The MVCR is specification for to open consent. 
+The MVCR is specification to open consent. 
 
 Open consent by:
 * The grantee obtains a record of consent at point of consent so as to be contextually usable
