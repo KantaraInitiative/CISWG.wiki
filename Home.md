@@ -3,9 +3,9 @@
 The MVCR is specification for to open consent. 
 
 Open consent by:
-* The subject obtains a record of consent at point of consent so as to be contextually usable
-* The subject can use the receipt to communicate with the data controller about the consent, 
-* The consent receipt can be used by the subject and the data controller to prove consent
+* The grantee obtains a record of consent at point of consent so as to be contextually usable
+* The grantee can use the receipt to communicate with the data controller about the consent, 
+* The consent receipt can be used by the grantee (data subject) and the grantor (Data Controller) to prove consent
  
 ## Validation: 
 * The consent receipt can be used to see if the contact and data controller fields are responsive to the minimum legal level in order to be valid for contextual use.
