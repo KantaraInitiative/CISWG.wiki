@@ -6,27 +6,27 @@ The MVCR is specification for to open consent.
 Open consent by:
 * The subject obtains a record of consent at point of consent so as to be contextually usable
 * The subject can use the receipt to communicate with the data controller about the consent, 
-* The consent receipt can be used to interact with the data controller and assert rights. I.e. withdraw consent, post consent
-* The policy fields have minimum requirements for the data put into them to be valid and 
-* Must be proportionally linked. I.e. if the receipt is written then the piece of paper then phone number and address are linked via paper.  If the context is digital than the contact information and address should be linked and viewable real time. 
-
+* The consent receipt can be used by the subject and the data controller to prove consent
+ 
 ## Validation: 
 * The consent receipt can be used to see if the contact and data controller fields are responsive to the minimum legal level in order to be valid for contextual use.
+* The policy fields have minimum requirements for the data put into them to be valid and 
+* Must be proportionally linked. I.e. if the receipt is written then the piece of paper then phone number and address are linked via paper.  If the context is digital than the contact information and address should be linked and viewable real time.
 
 ## Interoperability:
-There is a project kit for finding the legal reference and notice requirements for each field relevant to your jurisdiction and legal context so that the receipt can scale.  (Knowledge Base Link)
+* There is a project kit for finding the legal reference and notice requirements for each field relevant to your jurisdiction and legal context so that the receipt can scale.  (Knowledge Base Link)
+* The fields themselves provide the minimum common consent policy template and the use of this specification as standard to make it and Open Consent receipt. Requiring the order of the fields to mandatory for the spec implementation to be compliant. 
 
-The fields themselves provide the minimum common consent policy template and the use of this specification as standard to make it and Open Consent receipt. Requiring the order of the fields to mandatory for the spec implementation to be compliant. 
-
-In this regard, valid and responsive contact information; purpose and sharing policy links to those purposes are collectable for all contexts in policy and tech frameworks attached. 
+* The receipt perform on valid and responsive contact information, purpose and sharing policy links, and is intended to be operated so that proportional links can be collected for all contexts. (AKA Open)
 
 Optional fields are then listed to provide added functionality, compliance and notice requirements. 
 
-The receipt is legal policy document in so much that is designed to be a host to consent, notice and trust tech to extend the receipt, as well it is intended to link notice requirements for the consent to be legally open to the receipt. Making mandatory links proportional to context of consent recorded in the receipt so that it can be scaled to any (all).  (Including: icons trust frameworks, identity frameworks and reputation frameworks)
+##Legal Policy
+The receipt is a legal policy document in so much that is designed to be a host to consent notice requirements and trust certifiable tech to extend the receipt, as well it is intended to link notice requirements for the consent to be legally open to the receipt. Making mandatory links proportional to context of consent recorded in the receipt so that it can be scaled to any (all).  (Including: icons trust frameworks, identity frameworks and reputation frameworks)
 
-Making the consent receipt versatile and scalable for the market self-regulation of consent. 
+Measurable as basis for consent frameworks by being a versatile consent receipt that is scalable for market and cross domain self-regulation of consent. 
 
-All components of the receipt are then usable in any order post consent to create iterations to the consent and its extended preference in order to maintain a current consent authorisation policy. 
+All components of the receipt are then usable in any order post consent to create iterations to the consent and its extended preference in order to maintain a current consent authorisation policy across contexts. 
 
 # Index
 The MVCR Specification has 6 Sections
