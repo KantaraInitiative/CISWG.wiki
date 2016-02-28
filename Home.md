@@ -10,9 +10,10 @@ Open consent by:
 * The policy fields have minimum requirements for the data put into them to be valid and 
 * Must be proportionally linked. I.e. if the receipt is written then the piece of paper then phone number and address are linked via paper.  If the context is digital than the contact information and address should be linked and viewable real time. 
 
-Validation: 
+## Validation: 
 * The consent receipt can be used to see if the contact and data controller fields are responsive to the minimum legal level in order to be valid for contextual use.
 
+## Interoperability
 There is a project kit for finding the legal reference and notice requirements for each field relevant to your jurisdiction and legal context so that the receipt can scale.  (Knowledge Base Link)
 
 The fields themselves provide the minimum common consent policy template and the use of this specification as standard to make it and Open Consent receipt. Requiring the order of the fields to mandatory for the spec implementation to be compliant. 
@@ -25,31 +26,42 @@ The receipt is legal policy document in so much that is designed to be a host to
 
 Making the consent receipt versatile and scalable for the market self-regulation of consent. 
 
-All components of the receipt are then usable in any order to create iterations of the receipt and to be linked for authorisation policy. 
+All components of the receipt are then usable in any order post consent to create iterations to the consent and its extended preference in order to maintain a current consent authorisation policy. 
 
-**Index
+# Index
 The MVCR Specification has 6 Sections
-*** Section 1: Header
-- Must Fields
-- Data Fields
-- Optional Fields
-- Example
-*** Section 2: Data Fields
- Must Fields
-- Data Fields
-- Optional Fields
-- Example
-*** Section 3: Must Fields
-It is recommend that the Data Fields and categories be used pre-v1. As a result these are recommended/mandatory for the version .08 of the consent receipt. 
-*** Section 4 Purpose Fields 
-Section 5:  Sharing
-Section 6: Extensibility
+## Section 1: Header
+* Must Fields
+* Data Fields
+* Optional Fields
+* Example
+## Section 2: Data Fields
+* Must Fields
+* Data Fields
+* Optional Fields
+* Example
+## Section 3: Must Fields
+* Must Fields
+* Data Fields
+* Optional Fields
+* Example
+## Section 4 Purpose Fields 
+* Must Fields
+* Data Fields
+* Optional Fields
+* Example
+## Section 5:  Sharing
+* Must Fields
+* Data Fields
+* Optional Fields
+* Example
+## Section 6: Extensibility
 - linking: tokens, icons, frameworks and tech
-*** Overall Table
+## Overall Table
 
-** Knowledge Base  **
-** Field Guidance and examples
-*** Project Kit (s)
+# Knowledge Base 
+## Field Guidance and examples
+## Project Kit (s)
 - Guide to getting legal notice requirements and best practices and adding to MVCR
 - Guide to adding frameworks
-** Purpose Fields
+## Purpose Fields
