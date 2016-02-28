@@ -16,10 +16,9 @@ Open consent by:
 ## Interoperability:
 * There is a project kit for finding the legal reference and notice requirements for each field relevant to your jurisdiction and legal context so that the receipt can scale.  (Knowledge Base Link)
 * The fields themselves provide the minimum common consent policy template and the use of this specification as standard to make it and Open Consent receipt. Requiring the order of the fields to mandatory for the spec implementation to be compliant. 
+* (note: The receipt is intended to perform if valid and responsive contact information is provided. Purpose, sharing policy links, frameworks are intended to be proportional to technology used to collect the PII.  In so much that this MVCR is designed so that it can be used in all contexts. (AKA Open Consent)
 
-* The receipt perform on valid and responsive contact information, purpose and sharing policy links, and is intended to be operated so that proportional links can be collected for all contexts. (AKA Open)
-
-Optional fields are then listed to provide added functionality, compliance and notice requirements. 
+Optional fields are then listed to provide commonly required basic consent functionality, compliance and notice requirements. 
 
 ##Legal Policy
 The receipt is a legal policy document in so much that is designed to be a host to consent notice requirements and trust certifiable tech to extend the receipt, as well it is intended to link notice requirements for the consent to be legally open to the receipt. Making mandatory links proportional to context of consent recorded in the receipt so that it can be scaled to any (all).  (Including: icons trust frameworks, identity frameworks and reputation frameworks)
