@@ -4,7 +4,7 @@ The purpose of this section is to set out the meta-data for the consent transact
 
 | Field Name | Data Type | Description | Type | Notes |
 | --- | --- | --- | --- | --- |
-| Jurisdiction | text | The legal jurisdiction that the PII controller will apply to this collection of PII | Required | jurisdiction - string. ISO two-letter country code if applicable, otherwise free. Typically should be an ISO two letter country code |
+| Jurisdiction | text | This data that this receipt refers to has been collected  under the laws of XX jurisdiction/country   | Required | jurisdiction - string. ISO two-letter country code if applicable, otherwise free. Typically should be an ISO two letter country code |
 | Consent Time Stamp | iat - number. Integer number of seconds since 1970-01-01 00:00:00 GMT | The time and date that the consent receipt was issued | Required | Date and time including time zone, or in UTC |
 | Collection Method | moc - Method of collection | A description of how the consent was collected | Optional | Describe the type and method collection method such as "Implied by completion of web form" or "Expressed with opt-in check box". |
 | Collection Site | iss - string. HTTPS URL | Identify the location where the collection occurred | Required | Typically a URI such as http://www.consentreceipt.org for web transactions. |
