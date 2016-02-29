@@ -1,5 +1,5 @@
 
-# Index
+
 The MVCR Specification has 6 Sections
 
 ## Section 1: Header
